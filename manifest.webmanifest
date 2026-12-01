@@ -25,5 +25,15 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Le dieu Thot",
+      "url": "thot-dieu-egyptien.html"
+    },
+    {
+      "name": "L’Éden",
+      "url": "eden-paradis.html"
+    }
   ]
 }
