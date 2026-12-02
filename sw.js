@@ -1,6 +1,6 @@
 /* MonTirSportif – site Thot : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-thot-2026-12-02a';
+var VERSION = 'mts-thot-2026-12-02b';
 var PRECACHE = [
   "./",
   "a-propos.html",
@@ -31,7 +31,7 @@ var PRECACHE = [
   "img/picto-thot.png",
   "img/thot-logo.png",
   "js/listen.js",
-  "js/nav.js?v=20261202nav",
+  "js/nav.js?v=20261202hdr",
   "js/search.js?v=20261202",
   "js/share.js?v=20261201b",
   "manifest.webmanifest"
