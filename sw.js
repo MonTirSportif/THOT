@@ -1,6 +1,6 @@
 /* MonTirSportif – site Thot : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-thot-2026-12-12-seo-arb';
+var VERSION = 'mts-thot-2026-12-13-stab';
 var PRECACHE = [
   "./",
   "img/icones.svg",
@@ -12,7 +12,7 @@ var PRECACHE = [
   "plan-du-site.html",
   "thot-dieu-egyptien.html",
   "offline.html",
-  "css/site.css?v=20261209b",
+  "css/site.css?v=20261213stab",
   "fonts/barlow-condensed-latin-600-normal.woff2",
   "fonts/barlow-condensed-latin-700-normal.woff2",
   "fonts/inter-latin-400-normal.woff2",
@@ -32,7 +32,7 @@ var PRECACHE = [
   "img/picto-thot.webp",
   "img/thot-logo.webp",
   "js/listen.js",
-  "js/nav.js?v=20261212arb",
+  "js/nav.js?v=20261213stab",
   "js/search.js?v=20261212arb",
   "js/share.js?v=20261201b",
   "manifest.webmanifest"
