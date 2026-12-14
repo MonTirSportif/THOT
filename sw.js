@@ -32,7 +32,7 @@ var PRECACHE = [
   "img/picto-thot.webp",
   "img/thot-logo.webp",
   "js/listen.js",
-  "js/nav.js?v=20261213stabq14",
+  "js/nav.js?v=20261214secu",
   "js/search.js?v=20261212arbq14",
   "js/share.js?v=20261201bq14",
   "manifest.webmanifest"
